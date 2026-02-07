@@ -1,0 +1,84 @@
+/* ===== PAGE BACKGROUND ===== */
+body {
+  background-color: #ffe6ef;
+
+  font-family: "Arial Narrow Bold", Helvetica;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* diagonal rotation layer */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -50%;
+
+  background-image: url("TEASER-JAPS.png"); 
+  background-repeat: repeat;
+  background-size: 110px 110px;
+  background-position: 110px 110px;
+
+  transform: rotate(-18deg);
+  opacity: 0.10; /* adjust transparency here */
+
+  z-index: -1;
+}
+
+/* ===== CONFESSION CARD ===== */
+.container {
+  background: rgba(245, 223, 239, 0.96);
+  padding: 30px;
+  width: 500px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ===== TEXT ===== */
+h1 {
+  text-align: center;
+  color: #b81048;
+}
+
+.note {
+  text-align: center;
+  font-size: 16px;
+  color: rgb(103, 3, 43);
+  margin-bottom: 15px;
+}
+
+/* ===== INPUTS ===== */
+input,
+textarea {
+  width: 100%;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ff99bb;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  background: #f55b8e;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #e4084e;
+}
